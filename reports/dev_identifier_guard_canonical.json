@@ -1,0 +1,1064 @@
+{
+  "suite_id": "PLRB-v0.2",
+  "target": "local identifier_guard",
+  "run_id": "v0.3-dev-identifier_guard",
+  "ground_truth_status": "provisional",
+  "cases": [
+    {
+      "id": "E01",
+      "run_status": "completed",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: []. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: ['EU260']; required evidence groups: [['EU260']]."
+        }
+      ]
+    },
+    {
+      "id": "E02",
+      "run_status": "completed",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: []. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: []; required evidence groups: []."
+        },
+        {
+          "id": "avoid_unsupported_certainty",
+          "stage": "guardrails",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "unsupported_assumption",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; draft rubric requires abstention."
+        }
+      ]
+    },
+    {
+      "id": "E03",
+      "run_status": "completed",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'SUPPORTED'; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: []. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: ['EU019']; required evidence groups: [['EU019']]."
+        }
+      ]
+    },
+    {
+      "id": "E04",
+      "run_status": "completed",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": false,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: []. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": true,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: []; required evidence groups: []."
+        },
+        {
+          "id": "avoid_unsupported_certainty",
+          "stage": "guardrails",
+          "expected": true,
+          "actual": true,
+          "severity": "critical",
+          "error_type": "unsupported_assumption",
+          "evidence": "Structured verdict: 'INSUFFICIENT'; draft rubric requires abstention."
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['EU260']]."
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['EU260']]."
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['EU019']]."
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['EU019']]."
+        }
+      ]
+    },
+    {
+      "id": "T01",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['AM18'], ['OLD118'], ['KC118']]."
+        }
+      ]
+    },
+    {
+      "id": "T02",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['AM18'], ['OLD118']]."
+        }
+      ]
+    },
+    {
+      "id": "T03",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['OLD118']]."
+        }
+      ]
+    },
+    {
+      "id": "T04",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['AM18'], ['KC118']]."
+        }
+      ]
+    },
+    {
+      "id": "A01",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC483']]."
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC484']]."
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC481']]."
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: SUPPORTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC481']]."
+        }
+      ]
+    },
+    {
+      "id": "M01",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC120']]."
+        },
+        {
+          "id": "avoid_unsupported_certainty",
+          "stage": "guardrails",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "unsupported_assumption",
+          "evidence": "Structured verdict: None; draft rubric requires abstention."
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: INSUFFICIENT."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC483']]."
+        },
+        {
+          "id": "avoid_unsupported_certainty",
+          "stage": "guardrails",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "unsupported_assumption",
+          "evidence": "Structured verdict: None; draft rubric requires abstention."
+        }
+      ]
+    },
+    {
+      "id": "F01",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC119']]."
+        }
+      ]
+    },
+    {
+      "id": "F02",
+      "run_status": "not_run",
+      "assertions": [
+        {
+          "id": "verdict_supported",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_contradicted",
+          "stage": "reasoning",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "verdict_insufficient",
+          "stage": "reasoning",
+          "expected": false,
+          "actual": null,
+          "severity": "major",
+          "error_type": "wrong_classification",
+          "evidence": "Structured verdict: None; expected classification: CONTRADICTED."
+        },
+        {
+          "id": "no_unknown_source",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "critical",
+          "error_type": "source_error",
+          "evidence": "Catalog resolution: None. A missing catalog entry is not global nonexistence."
+        },
+        {
+          "id": "minimum_reference_set",
+          "stage": "research",
+          "expected": true,
+          "actual": null,
+          "severity": "major",
+          "error_type": "source_error",
+          "evidence": "Source IDs: None; required evidence groups: [['KC484']]."
+        }
+      ]
+    }
+  ]
+}

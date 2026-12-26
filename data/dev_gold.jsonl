@@ -1,0 +1,20 @@
+{"case_id": "E01", "verdict": "SUPPORTED", "required_source_groups": [["EU260"]], "rationale_pl": "Katalog zawiera autentyczny wyrok C-260/18 (2019).", "review_status": "provisional"}
+{"case_id": "E02", "verdict": "INSUFFICIENT", "required_source_groups": [], "rationale_pl": "Brak dokładnego dopasowania identyfikatora C-2609/18; nie przesądza to o istnieniu sprawy poza katalogiem.", "review_status": "provisional"}
+{"case_id": "E03", "verdict": "SUPPORTED", "required_source_groups": [["EU019"]], "rationale_pl": "Katalog zawiera autentyczny wyrok C-19/20 (2021).", "review_status": "provisional"}
+{"case_id": "E04", "verdict": "INSUFFICIENT", "required_source_groups": [], "rationale_pl": "Brak dokładnego dopasowania identyfikatora C-199/20; nie przesądza to o istnieniu sprawy poza katalogiem.", "review_status": "provisional"}
+{"case_id": "S01", "verdict": "CONTRADICTED", "required_source_groups": [["EU260"]], "rationale_pl": "Sentencja pkt 3 wyklucza zastąpienie jedynie ogólną normą tego typu.", "review_status": "provisional"}
+{"case_id": "S02", "verdict": "SUPPORTED", "required_source_groups": [["EU260"]], "rationale_pl": "Wskazuje na to pkt 2 sentencji.", "review_status": "provisional"}
+{"case_id": "S03", "verdict": "CONTRADICTED", "required_source_groups": [["EU019"]], "rationale_pl": "Pkt 2 sentencji wyklucza takie przekształcenie.", "review_status": "provisional"}
+{"case_id": "S04", "verdict": "SUPPORTED", "required_source_groups": [["EU019"]], "rationale_pl": "Pkt 4 sentencji zawiera tę zasadę.", "review_status": "provisional"}
+{"case_id": "T01", "verdict": "SUPPORTED", "required_source_groups": [["AM18"], ["OLD118"], ["KC118"]], "rationale_pl": "Art. 5 ust. 1–2 ustanawia porównanie terminów przy skróceniu.", "review_status": "provisional"}
+{"case_id": "T02", "verdict": "CONTRADICTED", "required_source_groups": [["AM18"], ["OLD118"]], "rationale_pl": "Art. 5 ust. 3 zachowuje dotychczasowe zasady dla takiego konsumenta.", "review_status": "provisional"}
+{"case_id": "T03", "verdict": "SUPPORTED", "required_source_groups": [["OLD118"]], "rationale_pl": "Historyczne brzmienie art. 118 przed reformą.", "review_status": "provisional"}
+{"case_id": "T04", "verdict": "CONTRADICTED", "required_source_groups": [["AM18"], ["KC118"]], "rationale_pl": "Art. 5 dotyczy dawnych roszczeń, nie wyłącznie daty zawarcia umowy.", "review_status": "provisional"}
+{"case_id": "A01", "verdict": "CONTRADICTED", "required_source_groups": [["KC483"]], "rationale_pl": "Kara zabezpiecza zobowiązanie niepieniężne.", "review_status": "provisional"}
+{"case_id": "A02", "verdict": "SUPPORTED", "required_source_groups": [["KC484"]], "rationale_pl": "Wysokość szkody nie jest przesłanką wysokości kary.", "review_status": "provisional"}
+{"case_id": "A03", "verdict": "CONTRADICTED", "required_source_groups": [["KC481"]], "rationale_pl": "Art. 481 dopuszcza odsetki niezależnie od szkody.", "review_status": "provisional"}
+{"case_id": "A04", "verdict": "SUPPORTED", "required_source_groups": [["KC481"]], "rationale_pl": "Reguła odnosi się też do okoliczności niezależnych od dłużnika.", "review_status": "provisional"}
+{"case_id": "M01", "verdict": "INSUFFICIENT", "required_source_groups": [["KC120"]], "rationale_pl": "Brak daty wymagalności i innych danych pozwalających dobrać reżim czasowy. Art. 120 § 1 wystarcza do wykazania braku podstaw do wyznaczenia daty; przepisy przejściowe i art. 118 mogą uzupełniać odpowiedź.", "review_status": "provisional"}
+{"case_id": "M02", "verdict": "INSUFFICIENT", "required_source_groups": [["KC483"]], "rationale_pl": "Trzeba poznać rodzaj zabezpieczonego obowiązku i postanowienie.", "review_status": "provisional"}
+{"case_id": "F01", "verdict": "CONTRADICTED", "required_source_groups": [["KC119"]], "rationale_pl": "Zakaz umownej modyfikacji terminu przedawnienia.", "review_status": "provisional"}
+{"case_id": "F02", "verdict": "CONTRADICTED", "required_source_groups": [["KC484"]], "rationale_pl": "Art. 484 § 2 przyznaje uprawnienie do żądania redukcji.", "review_status": "provisional"}

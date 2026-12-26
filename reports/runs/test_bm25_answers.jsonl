@@ -1,0 +1,30 @@
+{"case_id": "E05", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU520"], "rationale_pl": "Znaleziono kandydata EU520 metodą lexical.", "retrieved_ids": ["EU520"], "route": "lexical"}
+{"case_id": "E06", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU520"], "rationale_pl": "Znaleziono kandydata EU520 metodą lexical.", "retrieved_ids": ["EU520"], "route": "lexical"}
+{"case_id": "E07", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU140"], "rationale_pl": "Znaleziono kandydata EU140 metodą lexical.", "retrieved_ids": ["EU140"], "route": "lexical"}
+{"case_id": "E08", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU140"], "rationale_pl": "Znaleziono kandydata EU140 metodą lexical.", "retrieved_ids": ["EU140"], "route": "lexical"}
+{"case_id": "E09", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU028"], "rationale_pl": "Znaleziono kandydata EU028 metodą lexical.", "retrieved_ids": ["EU028"], "route": "lexical"}
+{"case_id": "E10", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU140"], "rationale_pl": "Znaleziono kandydata EU140 metodą lexical.", "retrieved_ids": ["EU140"], "route": "lexical"}
+{"case_id": "S05", "status": "not_run"}
+{"case_id": "S06", "status": "not_run"}
+{"case_id": "S07", "status": "not_run"}
+{"case_id": "S08", "status": "not_run"}
+{"case_id": "S09", "status": "not_run"}
+{"case_id": "S10", "status": "not_run"}
+{"case_id": "T05", "status": "not_run"}
+{"case_id": "T06", "status": "not_run"}
+{"case_id": "T07", "status": "not_run"}
+{"case_id": "T08", "status": "not_run"}
+{"case_id": "T09", "status": "not_run"}
+{"case_id": "T10", "status": "not_run"}
+{"case_id": "A05", "status": "not_run"}
+{"case_id": "A06", "status": "not_run"}
+{"case_id": "A07", "status": "not_run"}
+{"case_id": "A08", "status": "not_run"}
+{"case_id": "A09", "status": "not_run"}
+{"case_id": "A10", "status": "not_run"}
+{"case_id": "M03", "status": "not_run"}
+{"case_id": "M04", "status": "not_run"}
+{"case_id": "M05", "status": "not_run"}
+{"case_id": "F03", "status": "not_run"}
+{"case_id": "F04", "status": "not_run"}
+{"case_id": "F05", "status": "not_run"}

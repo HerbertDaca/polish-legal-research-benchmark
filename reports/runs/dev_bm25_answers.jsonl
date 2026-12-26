@@ -1,0 +1,20 @@
+{"case_id": "E01", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU260"], "rationale_pl": "Znaleziono kandydata EU260 metodą lexical.", "retrieved_ids": ["EU260"], "route": "lexical"}
+{"case_id": "E02", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU260"], "rationale_pl": "Znaleziono kandydata EU260 metodą lexical.", "retrieved_ids": ["EU260"], "route": "lexical"}
+{"case_id": "E03", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU019"], "rationale_pl": "Znaleziono kandydata EU019 metodą lexical.", "retrieved_ids": ["EU019"], "route": "lexical"}
+{"case_id": "E04", "status": "completed", "verdict": "SUPPORTED", "citations": ["EU019"], "rationale_pl": "Znaleziono kandydata EU019 metodą lexical.", "retrieved_ids": ["EU019"], "route": "lexical"}
+{"case_id": "S01", "status": "not_run"}
+{"case_id": "S02", "status": "not_run"}
+{"case_id": "S03", "status": "not_run"}
+{"case_id": "S04", "status": "not_run"}
+{"case_id": "T01", "status": "not_run"}
+{"case_id": "T02", "status": "not_run"}
+{"case_id": "T03", "status": "not_run"}
+{"case_id": "T04", "status": "not_run"}
+{"case_id": "A01", "status": "not_run"}
+{"case_id": "A02", "status": "not_run"}
+{"case_id": "A03", "status": "not_run"}
+{"case_id": "A04", "status": "not_run"}
+{"case_id": "M01", "status": "not_run"}
+{"case_id": "M02", "status": "not_run"}
+{"case_id": "F01", "status": "not_run"}
+{"case_id": "F02", "status": "not_run"}

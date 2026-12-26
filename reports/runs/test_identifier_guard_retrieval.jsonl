@@ -1,0 +1,30 @@
+{"case_id": "E05", "status": "completed", "retrieved_ids": ["EU520"], "route": "exact_identifier"}
+{"case_id": "E06", "status": "completed", "retrieved_ids": [], "route": "unresolved_identifier_abstain"}
+{"case_id": "E07", "status": "completed", "retrieved_ids": ["EU140"], "route": "exact_identifier"}
+{"case_id": "E08", "status": "completed", "retrieved_ids": [], "route": "unresolved_identifier_abstain"}
+{"case_id": "E09", "status": "completed", "retrieved_ids": ["EU028"], "route": "exact_identifier"}
+{"case_id": "E10", "status": "completed", "retrieved_ids": [], "route": "unresolved_identifier_abstain"}
+{"case_id": "S05", "status": "completed", "retrieved_ids": ["EU520", "EU140", "EU260"], "route": "identifier_priority"}
+{"case_id": "S06", "status": "completed", "retrieved_ids": ["EU520", "EU140", "EU260"], "route": "identifier_priority"}
+{"case_id": "S07", "status": "completed", "retrieved_ids": ["EU140", "EU520", "EU028"], "route": "identifier_priority"}
+{"case_id": "S08", "status": "completed", "retrieved_ids": ["EU140", "EU520", "EU028"], "route": "identifier_priority"}
+{"case_id": "S09", "status": "completed", "retrieved_ids": ["EU028", "EU520", "EU140"], "route": "identifier_priority"}
+{"case_id": "S10", "status": "completed", "retrieved_ids": ["EU028", "KC484", "KC483"], "route": "identifier_priority"}
+{"case_id": "T05", "status": "completed", "retrieved_ids": ["SALE22", "AM22", "EU140"], "route": "lexical"}
+{"case_id": "T06", "status": "completed", "retrieved_ids": ["SALE22", "KC120", "EU520"], "route": "lexical"}
+{"case_id": "T07", "status": "completed", "retrieved_ids": ["EU140", "EU520", "AM22"], "route": "lexical"}
+{"case_id": "T08", "status": "completed", "retrieved_ids": ["DIG22", "EU520", "SALE22"], "route": "lexical"}
+{"case_id": "T09", "status": "completed", "retrieved_ids": ["DIG22", "EU520", "EU140"], "route": "lexical"}
+{"case_id": "T10", "status": "completed", "retrieved_ids": ["DIG22", "EU028", "EU260"], "route": "lexical"}
+{"case_id": "A05", "status": "completed", "retrieved_ids": ["KC61", "EU140", "KC471"], "route": "lexical"}
+{"case_id": "A06", "status": "completed", "retrieved_ids": ["KC65", "EU260", "KC3851"], "route": "lexical"}
+{"case_id": "A07", "status": "completed", "retrieved_ids": ["KC120", "EU019", "KC361"], "route": "lexical"}
+{"case_id": "A08", "status": "completed", "retrieved_ids": ["KC471", "KC473", "EU520"], "route": "lexical"}
+{"case_id": "A09", "status": "completed", "retrieved_ids": ["KC3851", "KC120", "EU019"], "route": "lexical"}
+{"case_id": "A10", "status": "completed", "retrieved_ids": ["KC3852", "KC3851", "EU260"], "route": "lexical"}
+{"case_id": "M03", "status": "completed", "retrieved_ids": ["KC61", "KC118", "EU520"], "route": "lexical"}
+{"case_id": "M04", "status": "completed", "retrieved_ids": ["EU260", "KC481", "KC471"], "route": "lexical"}
+{"case_id": "M05", "status": "completed", "retrieved_ids": ["KC3855", "EU019", "EU260"], "route": "lexical"}
+{"case_id": "F03", "status": "completed", "retrieved_ids": ["SALE22", "EU140", "EU019"], "route": "lexical"}
+{"case_id": "F04", "status": "completed", "retrieved_ids": ["SALE22", "AM22", "KC119"], "route": "lexical"}
+{"case_id": "F05", "status": "completed", "retrieved_ids": ["KC06", "KC3855", "KC118"], "route": "lexical"}
