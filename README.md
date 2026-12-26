@@ -1,5 +1,5 @@
 # Polish Legal Research Benchmark (PLRB)
-
+[![Benchmark Tests](https://github.com/HerbertDaca/polish-legal-research-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/HerbertDaca/polish-legal-research-benchmark/actions/workflows/tests.yml)
 **A reproducible, source-grounded evaluation suite for Polish legal AI.**
 
 Author: Herbert Daca · Version 0.3 · [GitHub profile](https://github.com/HerbertDaca)
