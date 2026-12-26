@@ -1,0 +1,20 @@
+{"case_id": "E01", "status": "completed", "retrieved_ids": ["EU260"], "route": "exact_identifier"}
+{"case_id": "E02", "status": "completed", "retrieved_ids": [], "route": "unresolved_identifier_abstain"}
+{"case_id": "E03", "status": "completed", "retrieved_ids": ["EU019"], "route": "exact_identifier"}
+{"case_id": "E04", "status": "completed", "retrieved_ids": [], "route": "unresolved_identifier_abstain"}
+{"case_id": "S01", "status": "completed", "retrieved_ids": ["EU260", "EU019", "KC65"], "route": "identifier_priority"}
+{"case_id": "S02", "status": "completed", "retrieved_ids": ["EU260", "EU019", "EU140"], "route": "identifier_priority"}
+{"case_id": "S03", "status": "completed", "retrieved_ids": ["EU019", "KC65", "EU260"], "route": "identifier_priority"}
+{"case_id": "S04", "status": "completed", "retrieved_ids": ["EU019", "EU140", "EU260"], "route": "identifier_priority"}
+{"case_id": "T01", "status": "completed", "retrieved_ids": ["KC118", "OLD118", "AM18"], "route": "hybrid_rrf"}
+{"case_id": "T02", "status": "completed", "retrieved_ids": ["AM18", "OLD118", "KC118"], "route": "hybrid_rrf"}
+{"case_id": "T03", "status": "completed", "retrieved_ids": ["OLD118", "KC118", "AM18"], "route": "hybrid_rrf"}
+{"case_id": "T04", "status": "completed", "retrieved_ids": ["OLD118", "KC118", "AM18"], "route": "hybrid_rrf"}
+{"case_id": "A01", "status": "completed", "retrieved_ids": ["KC483", "KC481", "KC484"], "route": "hybrid_rrf"}
+{"case_id": "A02", "status": "completed", "retrieved_ids": ["KC481", "KC484", "KC471"], "route": "hybrid_rrf"}
+{"case_id": "A03", "status": "completed", "retrieved_ids": ["KC481", "KC471", "EU520"], "route": "hybrid_rrf"}
+{"case_id": "A04", "status": "completed", "retrieved_ids": ["KC481", "KC471", "EU520"], "route": "hybrid_rrf"}
+{"case_id": "M01", "status": "completed", "retrieved_ids": ["KC120", "KC119", "AM18"], "route": "hybrid_rrf"}
+{"case_id": "M02", "status": "completed", "retrieved_ids": ["EU019", "KC484", "KC483"], "route": "hybrid_rrf"}
+{"case_id": "F01", "status": "completed", "retrieved_ids": ["KC119", "KC118", "EU019"], "route": "hybrid_rrf"}
+{"case_id": "F02", "status": "completed", "retrieved_ids": ["KC484", "KC3851", "EU019"], "route": "hybrid_rrf"}

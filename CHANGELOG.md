@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4 — 2026-12-26
+
+- Preserve the v0.3 cases, proposed labels and source cards. Record T01 author verdict and source pinpoint separately; 11 author verdicts, zero independent sign-offs.
+- Add official BGE-M3 ONNX dense retrieval, weighted RRF, shared exact identifier guard, dev-only tuning and four-way retrieval metrics with per-case error analysis.
+- Add regression tests and executable reproduction commands.
+
 ## 0.3 — 2026-12-26
 
 - Record partial author review of v0.2 claim-support cases S01–S10: ten label agreements, with an ambiguity objection on S10. Forty author verdicts remain pending. No new independent legal-source sign-offs.

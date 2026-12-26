@@ -16,7 +16,7 @@ def canonical(s):
 class BM25:
     def __init__(self,sources):
         self.sources=sources
-        self.docs={k:Counter(tokens(" ".join([v["title"],v["locator"],v["summary_pl"],*v["aliases"]]))) for k,v in sources.items()}
+        self.docs={k:Counter(tokens(document_text(v))) for k,v in sources.items()}
         self.lengths={k:sum(v.values()) for k,v in self.docs.items()}
         self.avg=sum(self.lengths.values())/len(self.docs)
         df=Counter(t for d in self.docs.values() for t in d)
@@ -32,26 +32,35 @@ class BM25:
 
     def retrieve(self,case,method="bm25",k=3):
         if k<1: raise ValueError("k must be positive")
-        hint=case.get("reference_hint")
-        query=" ".join([case["context_pl"],case["claim_pl"],hint or ""])
+        query=query_text(case)
         scores=self.rank(query)
         rank=[sid for sid,score in scores if score>0][:k]
         route="lexical"
         if method=="identifier_guard":
-            if hint:
-                exact=[sid for sid,s in self.sources.items()
-                       if s["kind"]=="judgment" and canonical(hint) in {canonical(x) for x in s["aliases"]}]
-                # The input explicitly asks about a named decision. No fuzzy substitution.
-                if case["category"]=="citation_lookup":
-                    rank=exact[:k]
-                    route="exact_identifier" if exact else "unresolved_identifier_abstain"
-                elif exact:
-                    rank=(exact+[sid for sid in rank if sid not in exact])[:k]
-                    route="identifier_priority"
-            # Otherwise keep the lexical baseline. This is not semantic judgment.
+            rank,route=apply_identifier_guard(case,self.sources,rank,k,route)
         elif method!="bm25":
             raise ValueError("Unknown method")
         return {"case_id":case["case_id"],"status":"completed","retrieved_ids":rank,"route":route}
+
+def query_text(case):
+    return " ".join([case["context_pl"],case["claim_pl"],case.get("reference_hint") or ""])
+
+def document_text(source):
+    return " ".join([source["title"],source["locator"],source["summary_pl"],*source["aliases"]])
+
+def apply_identifier_guard(case,sources,rank,k,route):
+    """Same exact-identifier rule, independent of the ranking backend."""
+    if k<1: raise ValueError("k must be positive")
+    hint=case.get("reference_hint")
+    rank=list(rank)
+    if hint:
+        exact=[sid for sid,s in sources.items()
+               if s["kind"]=="judgment" and canonical(hint) in {canonical(x) for x in s["aliases"]}]
+        if case["category"]=="citation_lookup":
+            return exact[:k],"exact_identifier" if exact else "unresolved_identifier_abstain"
+        if exact:
+            return (exact+[sid for sid in rank if sid not in exact])[:k],"identifier_priority"
+    return rank[:k],route
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

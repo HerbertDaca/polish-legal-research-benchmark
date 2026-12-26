@@ -1,0 +1,29 @@
+test_author_review_progress_separate_from_gold (test_benchmark.Tests.test_author_review_progress_separate_from_gold) ... ok
+test_claim_support_proposition_separate_from_authority (test_benchmark.Tests.test_claim_support_proposition_separate_from_authority) ... ok
+test_completed_rejects_null_citations (test_benchmark.Tests.test_completed_rejects_null_citations) ... ok
+test_completed_requires_fields (test_benchmark.Tests.test_completed_requires_fields) ... ok
+test_dataset (test_benchmark.Tests.test_dataset) ... ok
+test_duplicate_rows_rejected (test_benchmark.Tests.test_duplicate_rows_rejected) ... ok
+test_extras_known_not_hallucination (test_benchmark.Tests.test_extras_known_not_hallucination) ... ok
+test_guard_does_not_substitute_other_case (test_benchmark.Tests.test_guard_does_not_substitute_other_case) ... ok
+test_inference_without_answer_labels (test_benchmark.Tests.test_inference_without_answer_labels) ... ok
+test_missing_is_unknown_not_incorrect (test_benchmark.Tests.test_missing_is_unknown_not_incorrect) ... ok
+test_pre_review_complete_and_pending (test_benchmark.Tests.test_pre_review_complete_and_pending) ... ok
+test_provisional_is_not_production_pass (test_benchmark.Tests.test_provisional_is_not_production_pass) ... ok
+test_unknown_reference_blocks (test_benchmark.Tests.test_unknown_reference_blocks) ... ok
+test_unresolved_metric_has_denominator (test_benchmark.Tests.test_unresolved_metric_has_denominator) ... ok
+test_baselines_match_v03_saved_metrics (test_hybrid.HybridTests.test_baselines_match_v03_saved_metrics) ... ok
+test_cosine_not_magnitude (test_hybrid.HybridTests.test_cosine_not_magnitude) ... ok
+test_fixture_tuning (test_hybrid.HybridTests.test_fixture_tuning) ... ok
+test_guard_after_fusion_cannot_invent_identifier (test_hybrid.HybridTests.test_guard_after_fusion_cannot_invent_identifier) ... ok
+test_guard_unchanged (test_hybrid.HybridTests.test_guard_unchanged) ... ok
+test_invalid_vectors (test_hybrid.HybridTests.test_invalid_vectors) ... ok
+test_missing_dense_is_error (test_hybrid.HybridTests.test_missing_dense_is_error) ... ok
+test_ndcg (test_hybrid.HybridTests.test_ndcg) ... ok
+test_rrf_formula_and_ties (test_hybrid.HybridTests.test_rrf_formula_and_ties) ... ok
+test_t01_review_only (test_hybrid.HybridTests.test_t01_review_only) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.160s
+
+OK

@@ -1,0 +1,92 @@
+{
+  "primary": "recall_at_3",
+  "tie_breakers": [
+    "MRR@3",
+    "nDCG@3",
+    "lower unresolved return",
+    "weight closest to 1",
+    "constant closest to 60"
+  ],
+  "selected": {
+    "constant": 10,
+    "dense_weight": 2.0,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 0.9074074074074073,
+    "ndcg_at_k": 0.9346864531771515,
+    "unresolved_return_rate": 0.0
+  },
+  "trials": [
+    {
+      "constant": 1,
+      "dense_weight": 0.5,
+      "recall_at_k": 0.9444444444444444,
+      "mrr_at_k": 0.8148148148148148,
+      "ndcg_at_k": 0.8513531198438182,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 1,
+      "dense_weight": 1.0,
+      "recall_at_k": 0.9444444444444444,
+      "mrr_at_k": 0.8333333333333334,
+      "ndcg_at_k": 0.8659008702406469,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 1,
+      "dense_weight": 2.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.8981481481481483,
+      "ndcg_at_k": 0.9194805857066469,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 10,
+      "dense_weight": 0.5,
+      "recall_at_k": 0.8888888888888888,
+      "mrr_at_k": 0.7962962962962963,
+      "ndcg_at_k": 0.8235753420660404,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 10,
+      "dense_weight": 1.0,
+      "recall_at_k": 0.8888888888888888,
+      "mrr_at_k": 0.7962962962962963,
+      "ndcg_at_k": 0.8235753420660404,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 10,
+      "dense_weight": 2.0,
+      "recall_at_k": 1.0,
+      "mrr_at_k": 0.9074074074074073,
+      "ndcg_at_k": 0.9346864531771515,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 60,
+      "dense_weight": 0.5,
+      "recall_at_k": 0.8888888888888888,
+      "mrr_at_k": 0.7962962962962963,
+      "ndcg_at_k": 0.8235753420660404,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 60,
+      "dense_weight": 1.0,
+      "recall_at_k": 0.8888888888888888,
+      "mrr_at_k": 0.7962962962962963,
+      "ndcg_at_k": 0.8235753420660404,
+      "unresolved_return_rate": 0.0
+    },
+    {
+      "constant": 60,
+      "dense_weight": 2.0,
+      "recall_at_k": 0.9444444444444444,
+      "mrr_at_k": 0.8796296296296297,
+      "ndcg_at_k": 0.8996348002009594,
+      "unresolved_return_rate": 0.0
+    }
+  ]
+}

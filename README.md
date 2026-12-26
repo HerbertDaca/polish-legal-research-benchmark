@@ -2,7 +2,7 @@
 [![Benchmark Tests](https://github.com/HerbertDaca/polish-legal-research-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/HerbertDaca/polish-legal-research-benchmark/actions/workflows/tests.yml)
 **A reproducible, source-grounded evaluation suite for Polish legal AI.**
 
-Author: Herbert Daca · Version 0.3 · [GitHub profile](https://github.com/HerbertDaca)
+Author: Herbert Daca · Version 0.4 · [GitHub profile](https://github.com/HerbertDaca)
 
 ## Why this project?
 
@@ -10,9 +10,28 @@ A fluent legal answer can still be wrong: its citation may be unresolved, the ci
 
 The benchmark focuses on Polish civil and consumer law, including EU consumer case law relevant to Poland. All user scenarios are fictional. No court case files, confidential client documents, or proprietary legal databases are included.
 
-> **Status:** Research prototype. The 50 labels are proposed reference answers grounded in public legislation and judgments, and have undergone an AI-assisted source audit, but have not yet been independently lawyer-validated. The executed experiments are deterministic local software baselines, not answers from Beck-Noxtua, Libra or any LLM. Do not interpret these results as a comparison of commercial systems or as proof of production readiness.
+> **Status:** Research prototype. The 50 labels are proposed reference answers grounded in public legislation and judgments, and have undergone an AI-assisted source audit, but have not yet been independently lawyer-validated. The executed experiments include deterministic lexical baselines and local pretrained BGE-M3 dense retrieval, not answers from Beck-Noxtua, Libra or any generative LLM. Do not interpret these results as a comparison of commercial systems or as proof of production readiness.
 
-See [the preliminary source audit (Polish)](docs/GROUND_TRUTH_REVIEW_PL.md) and [partial author review](docs/HUMAN_REVIEW_PROGRESS.md). The author supplied ten verdicts for the previous v0.2 claim-support cases; all agreed with the proposed labels, and one ambiguity was identified and corrected. Feedback was sequential, so this is not an independent source validation. Forty author verdicts and all independent source sign-offs remain pending. [Changelog](CHANGELOG.md).
+See [the preliminary source audit (Polish)](docs/GROUND_TRUTH_REVIEW_PL.md) and [partial author review](docs/HUMAN_REVIEW_PROGRESS.md). The author supplied ten verdicts for the previous v0.2 claim-support cases; all agreed with the proposed labels, and one ambiguity was identified and corrected. Feedback was sequential, so this is not an independent source validation. T01 (v0.3) was additionally assessed as SUPPORTED with an original source pinpoint (Art. 5(1) of the Act of 13 April 2018). Eleven author verdicts have been recorded (ten on v0.2); 39 author verdicts and all independent source sign-offs remain pending. [Changelog](CHANGELOG.md).
+
+## v0.4 — dense and hybrid retrieval
+
+The update adds real [BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3) dense embeddings and Reciprocal Rank Fusion (RRF) on the same 25 source cards and 50 cases. The original BM25 and identifier guard are retained. The model is not fine-tuned; only RRF ranking parameters are selected on development cases. The exact-identifier guard is applied after fusion. Retrieval metrics are **not** answer correctness.
+
+- [Experiment protocol and results](docs/HYBRID_EXPERIMENT.md)
+- [Machine-readable results and rankings](reports/retrieval_v04/)
+- [Partial author review](docs/HUMAN_REVIEW_PROGRESS.md)
+
+![Four-way held-out retrieval comparison](reports/retrieval_v04/retrieval_comparison.png)
+
+| Test configuration | Recall@3 | MRR@3 | nDCG@3 | Unresolved return |
+|---|---:|---:|---:|---:|
+| BM25 | 90.74% | 85.19% | 85.14% | 3/3 |
+| BM25 + guard | 90.74% | 85.19% | 85.14% | 0/3 |
+| BGE-M3 | 94.44% | 87.04% | 88.26% | 3/3 |
+| RRF + guard | 94.44% | 94.44% | 94.03% | 0/3 |
+
+The nine-candidate grid selected RRF constant 10 and dense weight 2 on development only. Results cover 27 positive test cases plus 3 unresolved IDs; the public test split is not a private holdout. See the [category breakdown](reports/retrieval_v04/category_recall.png) and the [failure analysis](docs/HYBRID_EXPERIMENT.md#case-level-error-analysis).
 
 ## Dataset
 
@@ -81,7 +100,7 @@ Raw runs and machine-readable reports are committed under `reports/`. See [the e
 
 ## Quick start (Python 3.10+)
 
-No dependencies, external API keys, paid subscriptions, or network access are required for local evaluation.
+The original lexical baselines and scorer require only the Python standard library. The v0.4 dense experiment requires the optional pinned dependencies and an initial download of the public model; no API key or paid subscription is required.
 
 ```bash
 python -m src.data
